@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 160960,
-    "path": "\\\\?\\C:\\github\\poiesis\\south-bank-grand-arbour-brisbane\\dist\\south-bank-grand-arbour-brisbane.10d",
+    "path": "\\/?/<workspace>/poiesis/south-bank-grand-arbour-brisbane/dist/south-bank-grand-arbour-brisbane.10d",
     "sha256": "387dddf6ebae088f4a1b22b2eee9f0a401249d8412b754b00f3bde5d8c1c872b"
   },
   "textures": {

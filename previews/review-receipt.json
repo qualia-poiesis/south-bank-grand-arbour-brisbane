@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 720896,
-    "path": "\\\\?\\C:\\github\\poiesis\\south-bank-grand-arbour-brisbane\\dist\\south-bank-grand-arbour-brisbane.10d",
+    "path": "south-bank-grand-arbour-brisbane/dist/south-bank-grand-arbour-brisbane.10d",
     "sha256": "8d3c6f1e1eb565c66effb2d7ddab999501bb68b2dce1a59e0ee62373c7e85074"
   },
   "textures": {
     "asset_key": "outputs/south-bank-grand-arbour-brisbane.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\south-bank-grand-arbour-brisbane\\dist\\south-bank-grand-arbour-brisbane.hmc",
+    "hmc_path": "south-bank-grand-arbour-brisbane/dist/south-bank-grand-arbour-brisbane.hmc",
     "hmc_sha256": "c43bb59a40cd52bac5734e2ee2851a0863800bf153cea4ffb2c0bfe906fb21d8",
     "requested": 0,
     "resident": 0
